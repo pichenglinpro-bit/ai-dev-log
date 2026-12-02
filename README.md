@@ -11,5 +11,5 @@ Total days logged: **1**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
-| [2026-12-02](daily/2026/2026-12-02.md) | 建置去敏自動化 AI 開發日誌管線與 Git 多帳號憑證隔離，並以質傳視角統整 ALD 薄膜防蝕機制。 | `git`, `automation`, `security`, `ald`, `mass-transfer` |
+| [2026-12-02](daily/2026/2026-12-02.md) | 建置去敏 AI 日誌管線與 Git 多帳號隔離；實踐雙模型審查閉環、決定性向量 PDF／3D STEP 讀回驗證、浮點進位防護與突變抽查，並整合 ALD 質傳 2D 互動圖冊。 | `git`, `automation`, `security`, `testing`, `cad`, `pdf`, `multi-agent`, `ald` |
 <!-- INDEX_END -->
