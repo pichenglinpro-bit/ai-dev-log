@@ -11,7 +11,7 @@ Total days logged: **8**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
-| [2026-12-09](daily/2026/2026-12-09.md) | 實作單次 LLM 呼叫「主產出＋結構化依據」雙輸出並搭配程式化引文查核、將內容雜湊（SHA-256）增量 Two-Pass 盲測管線接進每日批次任務並修補中繼資料遺漏盲點、打造貫穿前端 `AbortController` 與受 CSRF 保護後端子行程中止的真暫停機制，以及歸納「強制關卡式」Agent Skill 設計原則。 | `llm-engineering`, `structured-output`, `sqlite`, `abort-controller`, `security`, `data-pipeline`, `ai-skills`, `debugging` |
+| [2026-12-09](daily/2026/2026-12-09.md) | 實作單次 LLM 呼叫雙輸出引文防幻覺與 SHA-256 增量評估管線、跨前後端真中止機制、零網路套件本機 CLI 子行程 AI 執行層與三態推估防線、TLA+／`pycel`／SVG→PDF 確定性驗證、重型引擎 70% 瘦身與零 CDN 互動活地圖工作台，以及 macOS `launchd`＋AI 雙軌排程與零產出歸因。 | `llm-engineering`, `structured-output`, `formal-verification`, `security`, `data-pipeline`, `architecture`, `launchd`, `ai-skills`, `debugging` |
 | [2026-12-08](daily/2026/2026-12-08.md) | 定位並根治多執行緒 HTTP 伺服器在 macOS `ulimit -n 256` 下的 SQLite WAL 檔案描述符洩漏、消除 ReportLab `Frame` 預設 `6pt` 內距造成的 PDF 版型偏移、揪出非單字尾符號搭配正則詞邊界（word boundary）的靜默失靈陷阱，並將架構門檻重構為僅管控正式碼 LOC 且完成跨工具兩級制開發標準落地。 | `sqlite`, `file-descriptors`, `macos`, `reportlab`, `pdf`, `regex`, `architecture-gate`, `ai-workflow` |
 | [2026-12-07](daily/2026/2026-12-07.md) | 統整多來源異質日期解析與「無日期固定置底」全端一致排序、跨國地名縮寫與全名碰撞防呆、實網髒資料抽查搭配獨立唯讀審查揪出隱性 P0 方法缺失與邊界漏洞，以及跨 AI 工具「兩級制（輕量／標準）」開發規格與測試標準整合。 | `date-parsing`, `sorting`, `geocoding`, `property-based-testing`, `code-review`, `python`, `javascript`, `ai-workflow` |
 | [2026-12-06](daily/2026/2026-12-06.md) | 補齊全球總經、財報 XBRL CapEx、公開 Job Board 週期差異與批次型新創佇列管線，並透過突變測試與多輪獨立唯讀審查修補 11 類真實工程邊界（月頻日曆對齊、Python ISO 週次日期陷阱、Pandas NaN Truthiness、來源前綴餓死、兩階段 `peek → commit` 去重與防幻覺區段出處強驗）。 | `data-pipeline`, `time-series`, `xbrl`, `python`, `testing`, `mutation-testing`, `code-review`, `guardrails` |
