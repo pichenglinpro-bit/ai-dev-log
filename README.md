@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **10**
+Total days logged: **11**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-13](daily/2026/2026-12-13.md) | 實作位元組級正則預篩與 SQLite WAL 跨進程指紋快取達成 `2.1x–2,852x` 黃金等價加速、透過 Hypothesis 屬性測試證偽揪出 8 項真實邊界反例、根治 OOXML `.docx` 複雜欄位碼超連結遺失、建立不弱化後端安全的 CSRF 自動刷新與受控式 AI 改寫＋去 AI 化節奏護欄，並收斂科學期刊級 2.5D 向量圖與免支撐霧面 PLA 視覺閉環治具設計原則。 | `performance`, `sqlite`, `property-based-testing`, `ooxml`, `security`, `csrf`, `llm-engineering`, `anti-ai`, `svg`, `cad` |
 | [2026-12-12](daily/2026/2026-12-12.md) | 實作無頭 CLI 子行程設定隔離與對照探針驗證、CadQuery／OpenCascade 3D HLR 投影與跨行程位元組決定性修復、分塊平行抽取搭配多執行緒 WSGI 伺服器的執行緒安全防線、多階段雙模型管線 `3.22x` 無損加速、零跳動檔案預覽與多鍵帶寬排序 Popover，以及自動化歸檔安全防線與文本規則消歧義。 | `cli-isolation`, `cad`, `opencascade`, `concurrency`, `llm-optimization`, `frontend`, `cdp`, `security`, `sorting`, `multi-agent` |
 | [2026-12-11](daily/2026/2026-12-11.md) | 實作不可變歷史產物約束下的「盤點反向擬合」與突變驗證閉環、無遮罩底部抽屜＋四角閃避與 CDP 幾何量測、規格驅動多代理 SVG 零重疊檢核與 `STARL+P` 工程敘事審計、macOS `launchd` TCC 權限攔截診斷與雙軌補跑自癒，以及逐條證據雙階段評分誤差分析與 SSOT 多軌同步稽核。 | `data-pipeline`, `mutation-testing`, `frontend`, `cdp`, `svg`, `launchd`, `macos`, `llm-evaluation`, `code-review`, `ai-workflow` |
 | [2026-12-09](daily/2026/2026-12-09.md) | 實作單次 LLM 呼叫雙輸出引文防幻覺與 SHA-256 增量評估管線、跨前後端真中止機制、零網路套件本機 CLI 子行程 AI 執行層與三態推估防線、TLA+／`pycel`／SVG→PDF 確定性驗證、重型引擎 70% 瘦身與零 CDN 互動活地圖工作台，以及 macOS `launchd`＋AI 雙軌排程與零產出歸因。 | `llm-engineering`, `structured-output`, `formal-verification`, `security`, `data-pipeline`, `architecture`, `launchd`, `ai-skills`, `debugging` |
