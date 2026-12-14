@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **11**
+Total days logged: **12**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-14](daily/2026/2026-12-14.md) | 根治多階段審核管線缺值死結並實作唯讀衍生狀態與副本 UI 閉環驗證、修復多源 API 真實首次發布日與分頁 `total: 0` 提前截斷及 `429` 跨查詢熔斷、收斂 F-Pattern 單一字型排版與全原生可編輯分層跨軟體交付（Pages／Keynote／SVG）、釐清 DoE／RSM 交互作用馬鞍點與 ANOVA 多重比較陷阱，並整理無外接感測器機械手臂視覺閉環四步觸發協議。 | `state-machine`, `api-design`, `pagination`, `data-pipeline`, `ux`, `doe`, `statistics`, `computer-vision`, `robotics`, `document-design` |
 | [2026-12-13](daily/2026/2026-12-13.md) | 實作位元組級正則預篩與 SQLite WAL 跨進程指紋快取達成 `2.1x–2,852x` 黃金等價加速、透過 Hypothesis 屬性測試證偽揪出 8 項真實邊界反例、根治 OOXML `.docx` 複雜欄位碼超連結遺失、建立不弱化後端安全的 CSRF 自動刷新與受控式 AI 改寫＋去 AI 化節奏護欄，並收斂科學期刊級 2.5D 向量圖與免支撐霧面 PLA 視覺閉環治具設計原則。 | `performance`, `sqlite`, `property-based-testing`, `ooxml`, `security`, `csrf`, `llm-engineering`, `anti-ai`, `svg`, `cad` |
 | [2026-12-12](daily/2026/2026-12-12.md) | 實作無頭 CLI 子行程設定隔離與對照探針驗證、CadQuery／OpenCascade 3D HLR 投影與跨行程位元組決定性修復、分塊平行抽取搭配多執行緒 WSGI 伺服器的執行緒安全防線、多階段雙模型管線 `3.22x` 無損加速、零跳動檔案預覽與多鍵帶寬排序 Popover，以及自動化歸檔安全防線與文本規則消歧義。 | `cli-isolation`, `cad`, `opencascade`, `concurrency`, `llm-optimization`, `frontend`, `cdp`, `security`, `sorting`, `multi-agent` |
 | [2026-12-11](daily/2026/2026-12-11.md) | 實作不可變歷史產物約束下的「盤點反向擬合」與突變驗證閉環、無遮罩底部抽屜＋四角閃避與 CDP 幾何量測、規格驅動多代理 SVG 零重疊檢核與 `STARL+P` 工程敘事審計、macOS `launchd` TCC 權限攔截診斷與雙軌補跑自癒，以及逐條證據雙階段評分誤差分析與 SSOT 多軌同步稽核。 | `data-pipeline`, `mutation-testing`, `frontend`, `cdp`, `svg`, `launchd`, `macos`, `llm-evaluation`, `code-review`, `ai-workflow` |
