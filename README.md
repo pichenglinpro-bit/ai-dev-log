@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **12**
+Total days logged: **13**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-15](daily/2026/2026-12-15.md) | 診斷 macOS `launchd` 受 TCC 保護攔截（`exit 126`）與批次 LLM 管線設定覆寫逾時／HTML 黏字破界誤殺、強化多源擷取存活檢查防維護誤關與獨立審查揪出的三類資料契約缺陷、修正 PDF 項目符號獨立成列的行數偏移並導入事實守衛／Anti-AI 語氣檢查與 Apple Pages 單層聚光範本程式化查核，並設計雙視角視覺閉環的五維防作弊複合目標函數。 | `macos`, `launchd`, `llm-pipeline`, `web-scraping`, `data-validation`, `pdf`, `apple-pages`, `computer-vision`, `robotics`, `workflow` |
 | [2026-12-14](daily/2026/2026-12-14.md) | 根治多階段審核管線缺值死結並實作唯讀衍生狀態與副本 UI 閉環驗證、修復多源 API 真實首次發布日與分頁 `total: 0` 提前截斷及 `429` 跨查詢熔斷、收斂 F-Pattern 單一字型排版與全原生可編輯分層跨軟體交付（Pages／Keynote／SVG）、釐清 DoE／RSM 交互作用馬鞍點與 ANOVA 多重比較陷阱，並整理無外接感測器機械手臂視覺閉環四步觸發協議。 | `state-machine`, `api-design`, `pagination`, `data-pipeline`, `ux`, `doe`, `statistics`, `computer-vision`, `robotics`, `document-design` |
 | [2026-12-13](daily/2026/2026-12-13.md) | 實作位元組級正則預篩與 SQLite WAL 跨進程指紋快取達成 `2.1x–2,852x` 黃金等價加速、透過 Hypothesis 屬性測試證偽揪出 8 項真實邊界反例、根治 OOXML `.docx` 複雜欄位碼超連結遺失、建立不弱化後端安全的 CSRF 自動刷新與受控式 AI 改寫＋去 AI 化節奏護欄，並收斂科學期刊級 2.5D 向量圖與免支撐霧面 PLA 視覺閉環治具設計原則。 | `performance`, `sqlite`, `property-based-testing`, `ooxml`, `security`, `csrf`, `llm-engineering`, `anti-ai`, `svg`, `cad` |
 | [2026-12-12](daily/2026/2026-12-12.md) | 實作無頭 CLI 子行程設定隔離與對照探針驗證、CadQuery／OpenCascade 3D HLR 投影與跨行程位元組決定性修復、分塊平行抽取搭配多執行緒 WSGI 伺服器的執行緒安全防線、多階段雙模型管線 `3.22x` 無損加速、零跳動檔案預覽與多鍵帶寬排序 Popover，以及自動化歸檔安全防線與文本規則消歧義。 | `cli-isolation`, `cad`, `opencascade`, `concurrency`, `llm-optimization`, `frontend`, `cdp`, `security`, `sorting`, `multi-agent` |
