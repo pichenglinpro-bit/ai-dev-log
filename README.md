@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **14**
+Total days logged: **15**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-20](daily/2026/2026-12-20.md) | 排除 Ruby 3.4 將 `bigdecimal` 移為 Bundled Gem 導致 Jekyll/Liquid 建置失敗與 Homebrew `PATH` 副作用、設計大規模 LLM 批次評分的兩階段漏斗（Two-Stage Funnel）搭配 SQLite WAL 斷點續跑與外部端點區域租戶除錯、識別預覽瀏覽器自動化大檔（`>1 GB`）下載遭暫存層清除的上限並即時止損，以及修復不換行空格（`U+00A0`）靜默退化與零信任取用外部開源設計規範。 | `ruby`, `jekyll`, `homebrew`, `llm-pipeline`, `sqlite`, `browser-automation`, `typography`, `security`, `workflow` |
 | [2026-12-19](daily/2026/2026-12-19.md) | 根除多階段 AI 管線誤注入 Demo Fixture 的模式隔離缺陷與 Red→Green 回歸測試、以第一性原理審查實體 DOE／Bayesian Optimization 閉環中的空間混淆與耗材漂移陷阱並建立 3σ 重複性關卡、修補 Verbatim 驗證器先轉小寫抹除黏字邊界與毒藥資料無限重試（並以 `caffeinate -is` 防止 macOS 休眠斷線），以及建立文件自動排版的直接結構解析／三軌事實核查與 SSOT 測試解耦慣例。 | `llm-pipeline`, `testing`, `doe`, `bayesian-optimization`, `macos`, `validation`, `apple-pages`, `ssot`, `workflow` |
 | [2026-12-15](daily/2026/2026-12-15.md) | 診斷 macOS `launchd` 受 TCC 保護攔截（`exit 126`）與批次 LLM 管線設定覆寫逾時／HTML 黏字破界誤殺、強化多源擷取存活檢查防維護誤關與獨立審查揪出的三類資料契約缺陷、修正 PDF 項目符號獨立成列的行數偏移並導入事實守衛／Anti-AI 語氣檢查與 Apple Pages 單層聚光範本程式化查核，並設計雙視角視覺閉環的五維防作弊複合目標函數。 | `macos`, `launchd`, `llm-pipeline`, `web-scraping`, `data-validation`, `pdf`, `apple-pages`, `computer-vision`, `robotics`, `workflow` |
 | [2026-12-14](daily/2026/2026-12-14.md) | 根治多階段審核管線缺值死結並實作唯讀衍生狀態與副本 UI 閉環驗證、修復多源 API 真實首次發布日與分頁 `total: 0` 提前截斷及 `429` 跨查詢熔斷、收斂 F-Pattern 單一字型排版與全原生可編輯分層跨軟體交付（Pages／Keynote／SVG）、釐清 DoE／RSM 交互作用馬鞍點與 ANOVA 多重比較陷阱，並整理無外接感測器機械手臂視覺閉環四步觸發協議。 | `state-machine`, `api-design`, `pagination`, `data-pipeline`, `ux`, `doe`, `statistics`, `computer-vision`, `robotics`, `document-design` |
