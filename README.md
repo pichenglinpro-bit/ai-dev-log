@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **17**
+Total days logged: **18**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-23](daily/2026/2026-12-23.md) | 定位 `launchd` 執行受保護資料夾腳本遭 macOS TCC 攔截全敗（exit code `126`／`Operation not permitted`）的根因、實踐跨層移除廢棄模組與「拒絕擠行式 LOC 預算」的多重驗證護欄、釐清狀態機「可逆撤回」與事件驅動版號的契約邊界、建立 Crossref＋OpenAlex 雙向引用交叉補漏以破除 LLM 記憶檢索偏差，以及落實靜態站點公開前全史稽核、本機 OCR 雜湊守恆歸檔與精準化 AI 協作提問規則。 | `macos`, `launchd`, `tcc`, `refactoring`, `mutation-testing`, `state-machine`, `literature-review`, `bayesian-optimization`, `github-pages`, `security-audit`, `ocr`, `ai-workflow` |
 | [2026-12-22](daily/2026/2026-12-22.md) | 定位本地測試 HTTP 伺服器 `request_queue_size` 預設 `5` 引發的偶發載圖失敗與零跳動無框架 Web UI（鎖定忙碌按鈕寬度、`scrollbar-gutter`、清除 `backdrop-filter` 捲動掉幀）、根治多來源網頁／ATS 爬蟲 5 類靜默歸零缺陷與 LibreSSL 2.8.3 缺乏 TLS 1.3 的環境陷阱、收斂多階段 AI 審查的「拒絕腦補」防線與批次合成驗證資料的防覆寫守衛／MIME 決定性排查，以及實踐簡報自動化結構稽核與不可逆批次清理閘門。 | `http-server`, `testing`, `css`, `web-performance`, `web-scraping`, `tls`, `llm-pipeline`, `data-validation`, `mutation-testing`, `automation`, `workflow` |
 | [2026-12-21](daily/2026/2026-12-21.md) | 補齊靜態站點 TDD 反例與突變測試（捕捉 Jekyll 靜默 ANSI 黃色警告、HTML 註解／上標解析漏洞與 `.gitignore` 目錄斜線擋不住同名 Symlink）、實踐多 Worktree 平行子代理開發與無頭瀏覽器全倉英文化驗證（含 macOS `osxkeychain` 單倉憑證隔離與 Office ZIP 內層 XML 0-CJK 掃描），以及收斂跨 AI 工具的單一規則主檔與 30 天實測配置減法。 | `jekyll`, `git`, `worktree`, `testing`, `i18n`, `security`, `sqlite`, `macos`, `ai-workflow`, `automation` |
 | [2026-12-20](daily/2026/2026-12-20.md) | 排除 Ruby 3.4 將 `bigdecimal` 移為 Bundled Gem 導致 Jekyll/Liquid 建置失敗與 Homebrew `PATH` 副作用、設計大規模 LLM 批次評分的兩階段漏斗（Two-Stage Funnel）搭配 SQLite WAL 斷點續跑與外部端點區域租戶除錯、識別預覽瀏覽器自動化大檔（`>1 GB`）下載遭暫存層清除的上限並即時止損，以及修復不換行空格（`U+00A0`）靜默退化與零信任取用外部開源設計規範。 | `ruby`, `jekyll`, `homebrew`, `llm-pipeline`, `sqlite`, `browser-automation`, `typography`, `security`, `workflow` |
