@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **19**
+Total days logged: **20**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-25](daily/2026/2026-12-25.md) | 在高難度多版次／多附件文件工程管線中揪出並根治 5 類契約破口（靜態樣板獨立數字誤觸零幻覺稽核、跨文件矛盾禁靜默放行、可達成選項隱藏假死鎖、API 覆寫白名單漏放與後填優先）、對齊自適應 DOE（Design of Experiments，實驗設計）與 Physics-Informed 代理模型六種融入法的盲審邊界（NaN 污染 `argmax` 與保留種子集「先跑後查」時序倒置）、釐清少樣本實驗最佳化的系統分工與元策略訓練前置門檻、拆解實體多批製程 DOE 的「換配方躍遷 vs. 雜訊」歸因與統計措辭盲審，以及落實 Level-3「失敗才升級」模型分流、`Record → Port → Check → Lift` 保行為改寫與具 24 小時保護窗的本機 AI 暫存安全清理。 | `llm-pipeline`, `data-validation`, `doe`, `bayesian-optimization`, `physics-informed`, `mutation-testing`, `statistics`, `streamlit`, `ai-workflow`, `cleanup` |
 | [2026-12-24](daily/2026/2026-12-24.md) | 根治跨對話 AI 交接「權威失真」引發的空題硬跑並將「禁擅改既有測試」升級為獨立旗標的 Git `pre-commit` 硬閘門、對齊實驗最佳化閉環的「達標輪數（Rounds-to-Target）」與有限元素查表模型的三大物理驗證陷阱、透過獨立唯讀盲審在合成壓力測試集與異質規格書解析器揪出 22 處隱性領域矛盾與欄位變異，以及落實跨供應商模型四題隔離沙盒實測（T1–T4）與自動化趨勢雷達的原連結盲核管線。 | `git-hooks`, `ai-workflow`, `bayesian-optimization`, `doe`, `fem`, `mutation-testing`, `document-parsing`, `benchmarking`, `blind-review`, `automation` |
 | [2026-12-23](daily/2026/2026-12-23.md) | 定位 `launchd` 執行受保護資料夾腳本遭 macOS TCC 攔截全敗（exit code `126`／`Operation not permitted`）的根因、實踐跨層移除廢棄模組與「拒絕擠行式 LOC 預算」的多重驗證護欄、釐清狀態機「可逆撤回」與事件驅動版號的契約邊界、建立 Crossref＋OpenAlex 雙向引用交叉補漏以破除 LLM 記憶檢索偏差，以及落實靜態站點公開前全史稽核、本機 OCR 雜湊守恆歸檔與精準化 AI 協作提問規則。 | `macos`, `launchd`, `tcc`, `refactoring`, `mutation-testing`, `state-machine`, `literature-review`, `bayesian-optimization`, `github-pages`, `security-audit`, `ocr`, `ai-workflow` |
 | [2026-12-22](daily/2026/2026-12-22.md) | 定位本地測試 HTTP 伺服器 `request_queue_size` 預設 `5` 引發的偶發載圖失敗與零跳動無框架 Web UI（鎖定忙碌按鈕寬度、`scrollbar-gutter`、清除 `backdrop-filter` 捲動掉幀）、根治多來源網頁／ATS 爬蟲 5 類靜默歸零缺陷與 LibreSSL 2.8.3 缺乏 TLS 1.3 的環境陷阱、收斂多階段 AI 審查的「拒絕腦補」防線與批次合成驗證資料的防覆寫守衛／MIME 決定性排查，以及實踐簡報自動化結構稽核與不可逆批次清理閘門。 | `http-server`, `testing`, `css`, `web-performance`, `web-scraping`, `tls`, `llm-pipeline`, `data-validation`, `mutation-testing`, `automation`, `workflow` |
