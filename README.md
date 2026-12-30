@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **24**
+Total days logged: **25**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2026-12-30](daily/2026/2026-12-30.md) | 透過三模型隔離盲審揪出 `openpyxl` 公式缺少快取值、Python 公式套件與 Excel `WORKDAY` 語意差異及人工答案鍵偏差；建立多階段 HITL 跨部門自動化流程的資料缺口盤點、最小揭露隔離與真實郵件安全重導護欄；並以跨供應商實碼體驗診斷定稿純原生「規格書風（Datasheet）」前端設計契約與 WCAG 對比驗證。 | `excel`, `openpyxl`, `python`, `blind-review`, `tdd`, `agentic-ai`, `hitl`, `workflow`, `security`, `frontend`, `wcag`, `vanilla-js` |
 | [2026-12-29](daily/2026/2026-12-29.md) | 落地 Agentic AI 兩段式評分器、Trace 脫敏飛輪與 Shadow→Canary→Kill Switch 漸進上線規格；透過雙模型唯讀盲審修補 Git Scope Guard 的改名／中文路徑繞過漏洞與開發規範整合衝突；並於本機 SRS 練習工具實作中抓出 macOS 大小寫路徑繞過唯讀守衛、存檔前標記已結算造成假成功，以及突變測試直指實體唯讀目錄等高危陷阱。 | `agentic-ai`, `evals`, `observability`, `git-hooks`, `blind-review`, `mutation-testing`, `macos`, `python`, `security`, `tdd` |
 | [2026-12-28](daily/2026/2026-12-28.md) | 透過四輪跨模型唯讀盲審收斂非同步報表匯出系統架構（補齊任務租約憑證、伺服器端雙重驗權、`410 Gone` 生命週期與併發 SLA 數學驗算）、建立 Workflow＋自主 Agent＋HITL 分工與軟／硬安全護欄（Interlock），並以硬體 Testbench 致敏原則與 Tool Call Trajectory 設計 Agent Evals 防假綠燈與提示詞注入。 | `system-design`, `async-queue`, `c4-model`, `adr`, `blind-review`, `agentic-ai`, `hitl`, `guardrails`, `evals`, `testing`, `python` |
 | [2026-12-27](daily/2026/2026-12-27.md) | 建立長片雙語 SRT 分段平行翻譯與自動化品質驗證管線、在缺少字幕燒錄濾鏡的 macOS 環境實作 PNG 圖層硬燒與 `mov_text` 無損可開關字幕軌封裝（附 AVFoundation 實測與 40 ms 偏移反向驗證）、透過 Hold-out 隔離＋突變測試＋跨模型唯讀盲審揪出 CLI 硬連結（hard link）防覆寫缺口與 CSV 保密標記 Fail-Open 外洩漏洞，以及系統化實操 Deep Module、Information Hiding、C4 四層圖與 ADR 架構設計。 | `ffmpeg`, `subtitles`, `avfoundation`, `python`, `security`, `fail-closed`, `mutation-testing`, `blind-review`, `software-architecture`, `c4-model`, `adr` |
