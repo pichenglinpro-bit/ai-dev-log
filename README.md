@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **26**
+Total days logged: **27**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2027-01-01](daily/2027/2027-01-01.md) | 完成真實郵件（SMTP／IMAP）Canary 閉環實測並根治 Gmail HTML `<blockquote>`／`mailto:` 標籤解析陷阱與固定效期跨年治理；以樹外 Harness＋分段投料確立終局純淨盲測（Holdout）防洩題架構；透過雙模型四輪盲審收斂零框架本機協作 Web 工具的同源 `Origin` 強制防禦、樂觀拓樸鎖與跨寬度 SVG 零重疊驗證；並補齊衍生主資料連動同步、OOXML 內層 XML 突變反測與個人 AI 工作流漸進演進準則。 | `email`, `html-parsing`, `python`, `security`, `blind-testing`, `evals`, `blind-review`, `http-server`, `svg`, `ooxml`, `mutation-testing`, `bash`, `ai-workflow` |
 | [2026-12-31](daily/2026/2026-12-31.md) | 透過跨供應商唯讀審計（突變測試、`sys.addaudithook` 與歷史紅燈重現）補齊 Eval 閘門與測試防假綠盲區；剖析 symlink 沙盒寫入穿透、HTML CSS 隱藏樣式走私與 HITL 簽核附件雜湊綁定等安全邊界；並以「通用主檔＋突變副本反測」建立跨文件一致性閉環與模型無關簡報視覺 Agent Skill 設計。 | `blind-review`, `mutation-testing`, `evals`, `security`, `symlink`, `html-parsing`, `python`, `hitl`, `agentic-ai`, `document-validation`, `agent-skills` |
 | [2026-12-30](daily/2026/2026-12-30.md) | 透過三模型隔離盲審揪出 `openpyxl` 公式缺少快取值、Python 公式套件與 Excel `WORKDAY` 語意差異及人工答案鍵偏差；建立多階段 HITL 跨部門自動化流程的資料缺口盤點、最小揭露隔離與真實郵件安全重導護欄；並以跨供應商實碼體驗診斷定稿純原生「規格書風（Datasheet）」前端設計契約與 WCAG 對比驗證。 | `excel`, `openpyxl`, `python`, `blind-review`, `tdd`, `agentic-ai`, `hitl`, `workflow`, `security`, `frontend`, `wcag`, `vanilla-js` |
 | [2026-12-29](daily/2026/2026-12-29.md) | 落地 Agentic AI 兩段式評分器、Trace 脫敏飛輪與 Shadow→Canary→Kill Switch 漸進上線規格；透過雙模型唯讀盲審修補 Git Scope Guard 的改名／中文路徑繞過漏洞與開發規範整合衝突；並於本機 SRS 練習工具實作中抓出 macOS 大小寫路徑繞過唯讀守衛、存檔前標記已結算造成假成功，以及突變測試直指實體唯讀目錄等高危陷阱。 | `agentic-ai`, `evals`, `observability`, `git-hooks`, `blind-review`, `mutation-testing`, `macos`, `python`, `security`, `tdd` |
