@@ -7,10 +7,11 @@ All entries are sanitized and generalized to focus purely on reusable technical 
 ## Daily Index
 
 <!-- INDEX_START -->
-Total days logged: **27**
+Total days logged: **28**
 
 | Date | Summary | Tags |
 | :--- | :--- | :--- |
+| [2027-01-02](daily/2027/2027-01-02.md) | 透過多輪跨供應商盲審根治多格式檔案線上預覽（PDF／Excel／DOCX／EML／3D STEP）之雙視角外洩、`%2F`／大小寫控制檔繞過與 3D 投影手性反轉；拆解零框架 Web 工作台前後端契約漂移、三態檢核語意、凍結快照失真與異質時間軸截斷；確立「AI 判讀＋確定性外層覆核＋封閉白名單定版」之動態進版引擎設計與單分支分波平行開發模式；並完成 AI-First 系統語言（Blood）之務實選型評估。 | `security`, `web-preview`, `3d-projection`, `blind-review`, `mutation-testing`, `frontend`, `fsm`, `ai-agent`, `parallel-dev`, `cad`, `programming-languages` |
 | [2027-01-01](daily/2027/2027-01-01.md) | 完成真實郵件（SMTP／IMAP）Canary 閉環實測並根治 Gmail HTML `<blockquote>`／`mailto:` 標籤解析陷阱與固定效期跨年治理；以樹外 Harness＋分段投料確立終局純淨盲測（Holdout）防洩題架構；透過雙模型四輪盲審收斂零框架本機協作 Web 工具的同源 `Origin` 強制防禦、樂觀拓樸鎖與跨寬度 SVG 零重疊驗證；並補齊衍生主資料連動同步、OOXML 內層 XML 突變反測與個人 AI 工作流漸進演進準則。 | `email`, `html-parsing`, `python`, `security`, `blind-testing`, `evals`, `blind-review`, `http-server`, `svg`, `ooxml`, `mutation-testing`, `bash`, `ai-workflow` |
 | [2026-12-31](daily/2026/2026-12-31.md) | 透過跨供應商唯讀審計（突變測試、`sys.addaudithook` 與歷史紅燈重現）補齊 Eval 閘門與測試防假綠盲區；剖析 symlink 沙盒寫入穿透、HTML CSS 隱藏樣式走私與 HITL 簽核附件雜湊綁定等安全邊界；並以「通用主檔＋突變副本反測」建立跨文件一致性閉環與模型無關簡報視覺 Agent Skill 設計。 | `blind-review`, `mutation-testing`, `evals`, `security`, `symlink`, `html-parsing`, `python`, `hitl`, `agentic-ai`, `document-validation`, `agent-skills` |
 | [2026-12-30](daily/2026/2026-12-30.md) | 透過三模型隔離盲審揪出 `openpyxl` 公式缺少快取值、Python 公式套件與 Excel `WORKDAY` 語意差異及人工答案鍵偏差；建立多階段 HITL 跨部門自動化流程的資料缺口盤點、最小揭露隔離與真實郵件安全重導護欄；並以跨供應商實碼體驗診斷定稿純原生「規格書風（Datasheet）」前端設計契約與 WCAG 對比驗證。 | `excel`, `openpyxl`, `python`, `blind-review`, `tdd`, `agentic-ai`, `hitl`, `workflow`, `security`, `frontend`, `wcag`, `vanilla-js` |
